@@ -1,0 +1,61 @@
+
+
+:root {
+    --cor-do-fundo:#3f76a6;
+    --cor-da-letra:#282e40;
+    --cor-do-botao:#66a3d9;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+nav {
+    background-color: var(--cor-do-fundo);
+}
+
+.links-a a:hover {
+    border-bottom:2px solid skyblue;
+    margin:-5px;
+}
+
+.box-1 {
+    width: 500px;
+    height:200px;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+ .btn-success {
+    background-color: var(--cor-do-fundo);
+}
+
+.bg-div {
+  background-color: #66a3d9;
+  
+}
+
+footer {
+    background-color: var(--cor-da-letra);
+    text-align: center;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+footer li {
+    padding: 10px;
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+}
+
